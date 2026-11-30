@@ -110,7 +110,7 @@ const authConfigBuilder = (strings, process) => {
   if (process === "signup") {
     syncLang(signupElements, strings);
     username.onBlur = usernameOnBlur;
-    array = [...loginElements, ...signupElements, privacy, tos];
+    array = [...loginElements, ...signupElements];
   }
 
   if (process === "login") {
