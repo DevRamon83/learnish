@@ -7,6 +7,7 @@ const useTabRouting = (setCurrentTab) => {
 
   const [searchParams] = useSearchParams();
   const initialTab = searchParams.get("tab");
+  const sender = searchParams.get("sender");
   const navigate = useNavigate();
 
   useEffect(() => {
@@ -14,6 +15,8 @@ const useTabRouting = (setCurrentTab) => {
     setCurrentTab(initialTab);
     navigate(`/user/${user.type}/${user.id}`);
   }, [initialTab]);
+
+  return { senderNotification: sender };
 };
 
 export default useTabRouting;
