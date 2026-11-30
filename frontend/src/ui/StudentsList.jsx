@@ -1,13 +1,24 @@
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
 import { classes } from "../constants/components/messages";
 import getPicUrl from "../helpers/getPicUrl";
 import useHorizontalScroll from "../hooks/useHorizontalScroll";
 
-export default function StudentsList({ list, current, studentHandler }) {
+export default function StudentsList({
+  list,
+  current,
+  studentHandler,
+  senderNotification,
+}) {
   const refContainer = useRef(null);
 
   const scrollToRight = useHorizontalScroll(refContainer, "left");
   const scrollToLeft = useHorizontalScroll(refContainer, "right");
+
+  useEffect(() => {
+    if (!senderNotification) return;
+    const sender = list.find((user) => user.username === senderNotification);
+    studentHandler(sender);
+  }, [senderNotification]);
 
   return (
     <div className={classes.scrollWrapper}>

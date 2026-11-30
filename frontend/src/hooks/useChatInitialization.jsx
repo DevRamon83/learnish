@@ -21,6 +21,7 @@ export const useChatInitialization = (user) => {
             storage: "supabase",
           },
         },
+        ...user.studentsList,
       ]);
     }
   }, [user]);
