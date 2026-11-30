@@ -1,7 +1,42 @@
 @use "../breakpoints";
 
+.exercises__cardsContainer {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 35px;
+  padding: 45px;
+}
+
 .exercises__cardsContainer-hide {
   display: none;
+}
+
+.exercises__levelContainer {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 25px;
+}
+
+.exercise__levelBtn {
+  border: 1px solid black;
+  background-color: white;
+  border-radius: 5px;
+  width: 35px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.exercise__levelBtn-active {
+  @extend .exercise__levelBtn;
+  background-color: black;
+  color: white;
 }
 
 .exercise__panel {
