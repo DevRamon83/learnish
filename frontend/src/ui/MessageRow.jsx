@@ -18,7 +18,14 @@ export default function MessageRow({ user, message, receiverID, classes }) {
       className={`${base}${user.id === message.senderID ? "myRow" : "yourRow"}`}
     >
       <div className={classes.container}>
-        <img className={classes.avatar} src={getPicUrl(picData)} />
+        <img
+          className={classes.avatar}
+          src={getPicUrl(picData)}
+          onError={(e) => {
+            e.currentTarget.onerror = null;
+            e.currentTarget.src = "/noPic.svg";
+          }}
+        />
         <div className={classes.text}>{message.content}</div>
       </div>
       <div className={classes.date}>
