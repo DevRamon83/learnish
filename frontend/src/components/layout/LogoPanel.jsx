@@ -28,7 +28,7 @@ export default function LogoPanel({
       username: user?.unreadMessages[0],
       profilePic: getMessageSenderPic(user),
     });
-  }, [user?.unreadMessages?.length]);
+  }, [user?.unreadMessages]);
 
   return (
     <>

@@ -36,12 +36,15 @@ export default function Navbar() {
 
   useEffect(() => {
     const { user } = auth;
-    if (isChatting || !user) return;
-    if (unreadMessages.length > 0) {
+    if (!user) return;
+    if (unreadMessages.length > 0 && !isChatting) {
       setLogoState("-open");
       setNotify(true);
+    } else if (notify) {
+      setLogoState("-close");
+      setNotify(false);
     }
-  }, [auth.user?.unreadMessages?.length, isChatting]);
+  }, [unreadMessages, isChatting]);
 
   usePersonalSettings();
 
@@ -65,7 +68,9 @@ export default function Navbar() {
 
   const goToMessages = () => {
     const { user } = auth;
-    navigate(`/user/${user.type}/${user.id}?tab=messages`);
+    navigate(
+      `/user/${user.type}/${user.id}?tab=messages&sender=${unreadMessages[0]}`,
+    );
     closeNotify();
   };
 
