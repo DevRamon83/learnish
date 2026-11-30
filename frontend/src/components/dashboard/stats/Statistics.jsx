@@ -15,6 +15,8 @@ import { classes } from "../../../constants/components/stats";
 export default function Statistics() {
   const { average, data } = useSelector((state) => state.stats);
   const { strings } = useLang(i18nAddresses.stats);
+  const error = useLang(i18nAddresses.errors);
+  const summary = useLang(i18nAddresses.summary);
   const [currentStat, setCurrentStat] = useState("spell");
   const [period, setPeriod] = useState("semiAnnually");
   const [labelY, setLabelY] = useState(null);
@@ -41,30 +43,41 @@ export default function Statistics() {
 
   return (
     <div className={classes.statsContainer}>
-      <Legend
-        errorKeys={errorKeys}
-        rawData={average.errorTypes}
-        currentStat={currentStat}
-        setCurrentStat={handleStatChange}
-        strings={strings}
-        classes={classes}
-      />
-      <StackedBarContainer
-        totalMistakes={totalMistakes}
-        rawAverage={rawAverage}
-        averageWord={average.words}
-        strings={strings.texts}
-        classes={classes}
-      />
-      <LineChartContainer
-        currentRawData={currentRawData}
-        setPeriod={setPeriod}
-        labelY={labelY}
-        currentStat={currentStat}
-        period={period}
-        strings={strings}
-        classes={classes}
-      />
+      {data.length !== 0 ? (
+        <>
+          <Legend
+            errorKeys={errorKeys}
+            rawData={average.errorTypes}
+            currentStat={currentStat}
+            setCurrentStat={handleStatChange}
+            strings={strings}
+            classes={classes}
+          />
+          <StackedBarContainer
+            totalMistakes={totalMistakes}
+            rawAverage={rawAverage}
+            averageWord={average.words}
+            strings={strings.texts}
+            classes={classes}
+          />
+          <LineChartContainer
+            currentRawData={currentRawData}
+            setPeriod={setPeriod}
+            labelY={labelY}
+            currentStat={currentStat}
+            period={period}
+            strings={strings}
+            classes={classes}
+          />
+        </>
+      ) : (
+        <div className={classes.noStats}>
+          <h2>
+            {error.strings.nothing} {summary.strings.summary}{" "}
+            {error.strings.present}
+          </h2>
+        </div>
+      )}
     </div>
   );
 }
