@@ -29,8 +29,9 @@ export default function FormInput({ Element, data }) {
     const result = data.returns.onBlur;
 
     if (result instanceof Promise) {
-      promiseHandler(result, setter);
-      return;
+      const controller = new AbortController();
+      promiseHandler(result, setter, controller.signal);
+      return () => controller.abort();
     }
 
     if (!result) return;

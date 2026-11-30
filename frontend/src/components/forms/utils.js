@@ -20,8 +20,9 @@ export const getErrorMsg = (input) => {
   return null;
 };
 
-export const promiseHandler = (result, setter) => {
+export const promiseHandler = (result, setter, signal) => {
   result.then((resolvedValue) => {
+    if (signal.aborted) return;
     const onBlur = getErrorMsg(resolvedValue);
     const { inputClass, iconSrc } = uiDefiner(onBlur);
     setter(onBlur, iconSrc, inputClass);
