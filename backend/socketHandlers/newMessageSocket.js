@@ -31,21 +31,27 @@ const getDataMessage = (senderData, message, error) => {
   };
 };
 
+const cleanCache = (messages, senderID) => {
+  messages.get(senderID).length === 1
+    ? messages.delete(senderID)
+    : messages.get(senderID).shift();
+};
+
 const newMessageSocket = async (io, contextMaps, message, socket) => {
   const { securityCache, connectedUsers, messages } = contextMaps;
   const senderID = socket.owner;
   const senderSession = connectedUsers.get(senderID);
+  if (!senderSession) return;
+
   const senderName = senderSession.username;
 
-  const isValidMessage = validateChatMessage(message.content);
+  const isValidMessage = validateChatMessage(message?.content);
   if (!isValidMessage) {
     banFromSocket(securityCache, senderID, senderName);
     return socket.emit("received_msg", { banned: true });
   }
 
   const { receiverID } = message;
-
-  if (!senderSession) return;
 
   const wantBan = passForwardOrBan(
     securityCache,
@@ -59,11 +65,14 @@ const newMessageSocket = async (io, contextMaps, message, socket) => {
   let error = banned ? "bannedReceiver" : "receiver404";
 
   let receiver = null;
+  let sender = null;
   let isReceiverValid = null;
 
   if (!banned) {
-    receiver = await workOnDb({ userID: receiverID }, "userExist");
-    isReceiverValid = await validReceiver(receiver, senderID, securityCache);
+    const usersData = await workOnDb({ receiverID, senderID }, "userExist");
+    receiver = usersData.receiver;
+    sender = usersData.sender;
+    isReceiverValid = await validReceiver(usersData, securityCache);
   }
 
   if (isReceiverValid && isReceiverValid.error === "banIt") {
@@ -73,6 +82,7 @@ const newMessageSocket = async (io, contextMaps, message, socket) => {
   if (isReceiverValid && isReceiverValid.error) {
     error = receiver.isBanned ? error : "notYourStudent";
     receiver = null;
+    cleanCache(messages, senderID);
   }
 
   const senderData = { senderName, senderID };
@@ -84,6 +94,7 @@ const newMessageSocket = async (io, contextMaps, message, socket) => {
 
   if (!newMessage) {
     data.error = "CannotSaveMessage";
+    cleanCache(messages, senderID);
     return socket.emit("received_msg", data);
   }
 
@@ -91,9 +102,7 @@ const newMessageSocket = async (io, contextMaps, message, socket) => {
   data.messageID = newMessage._id;
   data.createdAt = newMessage.createdAt;
 
-  messages.get(senderID).length === 1
-    ? messages.delete(senderID)
-    : messages.get(senderID).shift();
+  cleanCache(messages, senderID);
 
   data.whoAmI = "receiver";
   const isOnline = sendMessage(io, connectedUsers, data);
