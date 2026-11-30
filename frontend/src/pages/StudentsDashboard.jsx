@@ -20,7 +20,7 @@ export default function StudentsDashboard() {
   // (e.g., generating new summaries)rely on this up-to-date statistical data
   // to function correctly.
   useRetrieveStats();
-  useTabRouting(setCurrentTab);
+  const { senderNotification } = useTabRouting(setCurrentTab);
   useChatSignal(currentTab);
 
   // Initializes the local chat cache and keeps it synchronized with Redux live updates.
@@ -39,7 +39,12 @@ export default function StudentsDashboard() {
         {currentTab === "study" && <Study />}
         {currentTab === "stats" && <Statistics />}
         {currentTab === "settings" && <Settings userType="student" />}
-        {currentTab === "messages" && <Messages cache={messagesCache} />}
+        {currentTab === "messages" && (
+          <Messages
+            cache={messagesCache}
+            senderNotification={senderNotification}
+          />
+        )}
       </div>
     </main>
   );

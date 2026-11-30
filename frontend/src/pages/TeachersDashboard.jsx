@@ -20,7 +20,8 @@ export default function TeachersDashboard() {
 
   // Sets the active tab from URL params (e.g., via navbar notifications)
   // and cleans up the URL afterward.
-  useTabRouting(setCurrentTab);
+  const { senderNotification } = useTabRouting(setCurrentTab);
+
   // Determines if the user is chatting
   useChatSignal(currentTab);
   const studentsMapRef = useRef(new Map());
@@ -72,7 +73,10 @@ export default function TeachersDashboard() {
         )}
         {currentTab === "messages" && (
           <div className={classes.core}>
-            <Messages cache={messagesCache} />
+            <Messages
+              cache={messagesCache}
+              senderNotification={senderNotification}
+            />
           </div>
         )}
       </main>

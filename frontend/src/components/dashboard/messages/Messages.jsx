@@ -37,18 +37,13 @@ import StudentsList from "../../../ui/StudentsList";
  *      to prevent memory leaks.
  */
 
-export default function Messages({ cache }) {
+export default function Messages({ cache, senderNotification }) {
   const user = useSelector((state) => state.auth.user);
 
   // Tracks background messages received from other users while the current chat is open.
   // Used to display real-time visual alerts/badges inside the messages UI.
   const [notification, setNotification] = useState(null);
   const { strings } = useLang(i18nAddresses.dashboard);
-
-  const currentChatHandler = (student) => {
-    setReceiverID(student._id);
-    setReceiverUsername(student.username);
-  };
 
   const {
     chatList, // List of accounts the current user can chat with.
@@ -57,6 +52,11 @@ export default function Messages({ cache }) {
     receiverUsername,
     setReceiverUsername,
   } = useChatInitialization(user);
+
+  const currentChatHandler = (student) => {
+    setReceiverID(student._id);
+    setReceiverUsername(student.username);
+  };
 
   useEffect(() => {
     setNotification(null);
@@ -76,6 +76,7 @@ export default function Messages({ cache }) {
               list={chatList}
               current={receiverID}
               studentHandler={currentChatHandler}
+              senderNotification={senderNotification}
             />
           )}
           <ChatPanel
