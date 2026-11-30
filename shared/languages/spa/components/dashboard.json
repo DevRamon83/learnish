@@ -17,5 +17,31 @@
     "error": "algo salió mal",
     "selectOne": "Selecciona una cuenta para conversar",
     "textareaPlaceholder": "... tu mensaje"
+  },
+  "classrooms": {
+    "save": "guardar los cambios",
+    "classroomH2": "organiza tu clase",
+    "add": "añadir",
+    "close": "cerrar",
+    "createFirst": "Crea tu primera clase",
+    "pending": "Espera",
+    "info": "Haz clic en la flecha o en la papelera para añadir o eliminar al estudiante de la clase",
+    "missingColor": "Selecciona un color",
+    "missingAnimal": "Selecciona un animal",
+    "zeroAvailable": "Aún no tienes estudiantes inscritos o ya los has asignado a todos a una clase",
+    "choseAnotherColor": "Error: ya existe una insignia de este color",
+    "generic": "Algo salió mal, inténtalo de nuevo o contacta con el soporte",
+    "colorSelect": "Elige un color",
+    "animalSelect": "Elige un animal",
+    "classroomBadge": "La insignia de esta clase"
+  },
+  "studentManager": {
+    "summaries": "resúmenes",
+    "stats": "estadísticas",
+    "enrolled": "clase",
+    "homework": "tareas",
+    "noClassroom": "El estudiante no está inscrito en ninguna clase",
+    "noTexts": "Este estudiante aún no ha escrito nada",
+    "noSelection": "Selecciona un estudiante"
   }
 }

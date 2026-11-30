@@ -17,5 +17,31 @@
     "error": "quelque chose s'est mal passé",
     "selectOne": "Sélectionnez un compte avec lequel discuter",
     "textareaPlaceholder": "... votre message"
+  },
+  "classrooms": {
+    "save": "enregistrer les modifications",
+    "classroomH2": "organisez votre classe",
+    "add": "ajouter",
+    "close": "fermer",
+    "createFirst": "Créez votre première classe",
+    "pending": "Veuillez patienter",
+    "info": "Cliquez sur la flèche ou la corbeille pour ajouter ou retirer l'élève de la classe",
+    "missingColor": "Sélectionnez une couleur",
+    "missingAnimal": "Sélectionnez un animal",
+    "zeroAvailable": "Vous n'avez pas encore d'élèves inscrits ou vous les avez déjà tous affectés à une classe",
+    "choseAnotherColor": "Erreur : un badge de cette couleur existe déjà",
+    "generic": "Une erreur s'est produite, veuillez réessayer ou contacter l'assistance",
+    "colorSelect": "Choisissez une couleur",
+    "animalSelect": "Choisissez un animal",
+    "classroomBadge": "Le badge de cette classe"
+  },
+  "studentManager": {
+    "summaries": "résumés",
+    "stats": "statistiques",
+    "enrolled": "classe",
+    "homework": "devoirs",
+    "noClassroom": "L'élève n'est inscrit dans aucune classe",
+    "noTexts": "Cet élève n'a encore rien écrit",
+    "noSelection": "Sélectionnez un élève"
   }
 }

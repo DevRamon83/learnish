@@ -17,5 +17,31 @@
     "error": "something went wrong",
     "selectOne": "Select an account to chat with",
     "textareaPlaceholder": "... your message"
+  },
+  "classrooms": {
+    "save": "save changes",
+    "classroomH2": "organize your classroom",
+    "add": "add",
+    "close": "close",
+    "createFirst": "Create your first classroom",
+    "pending": "Please wait",
+    "info": "Click on the arrow or the trash bin to add or remove the student from the classroom",
+    "missingColor": "Select a color",
+    "missingAnimal": "Select an animal",
+    "zeroAvailable": "You don't have any enrolled students yet, or you have already assigned all of them to a classroom",
+    "choseAnotherColor": "Error: a badge with this color already exists",
+    "generic": "Something went wrong, please try again or contact support",
+    "colorSelect": "Choose a color",
+    "animalSelect": "Choose an animal",
+    "classroomBadge": "This classroom's badge"
+  },
+  "studentManager": {
+    "summaries": "summaries",
+    "stats": "stats",
+    "enrolled": "classroom",
+    "homework": "homework",
+    "noClassroom": "The student is not enrolled in any classroom",
+    "noTexts": "This student hasn't written anything yet",
+    "noSelection": "Select a student"
   }
 }

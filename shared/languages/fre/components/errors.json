@@ -62,5 +62,12 @@
   "invalidLessonLevel": "Niveau de la leçon manquant",
   "malformedAnswer": "La réponse correcte que vous avez saisie est invalide",
   "questionTooShort": "Le texte d'un exercice doit contenir au moins trois mots",
-  "invalidLastChar": "Le dernier caractère doit être une lettre (n'insérez pas de points ou de virgules à la fin)"
+  "invalidLastChar": "Le dernier caractère doit être une lettre (n'insérez pas de points ou de virgules à la fin)",
+  "noFile": "Joignez un fichier",
+  "tooBigPic": "Le fichier doit avoir une taille maximale de 2 Mo",
+  "choseAPic": "Sélectionnez une image",
+  "emailMissing": "Saisissez une adresse e-mail valide",
+  "missing@": "L'adresse e-mail saisie n'a pas un format valide",
+  "invalid": "L'adresse e-mail saisie n'est pas valide ;",
+  "sequence": "vous avez peut-être saisi un point deux fois"
 }

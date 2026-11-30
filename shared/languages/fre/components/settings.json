@@ -34,6 +34,7 @@
   "basicCost": "1€/mois",
   "proCost": "10€/mois",
   "send": "enregistrer",
+  "yourCurrency": "prix exprimés en ",
   "subscription": "Coût de l'abonnement",
   "tutoring": "Activer le service de tutorat",
   "speaking": "Activer le service de speaking",

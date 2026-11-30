@@ -62,5 +62,12 @@
   "invalidLessonLevel": "Missing lesson level",
   "malformedAnswer": "The correct answer you entered is invalid",
   "questionTooShort": "The text of an exercise must contain at least three words",
-  "invalidLastChar": "The last character must be a letter (do not include periods or commas at the end)"
+  "invalidLastChar": "The last character must be a letter (do not include periods or commas at the end)",
+  "noFile": "Attach a file",
+  "tooBigPic": "The file must have a maximum size of 2MB",
+  "choseAPic": "Select an image",
+  "emailMissing": "Enter a valid email",
+  "missing@": "The entered email does not have a valid format",
+  "invalid": "The entered email is not valid;",
+  "sequence": "you may have entered a dot twice"
 }

@@ -7,6 +7,7 @@
   "goToDashboard": "Torna alla tua area riservata",
   "lockedText": "Puoi sbloccare l lezione dalla tua area riservata se il tuo attuale piano lo consente; in caso contrario valuta un upgrade o aspetta domani",
   "yourStudents": "I tuoi studenti",
+  "yourClassroom": "Le tue classi",
   "zeroStudents": "Non hai studenti iscritti ai tuoi corsi",
   "checkSettings": "Verifica che il tuo profilo sia completo",
   "messages": {
@@ -17,5 +18,31 @@
     "error": "qualcosa è andato storto",
     "selectOne": "Seleziona un account con cui conversare",
     "textareaPlaceholder": "... il tuo messaggio"
+  },
+  "classrooms": {
+    "save": "salva le modifiche",
+    "classroomH2": "organizza la tua classe",
+    "add": "aggiungi",
+    "close": "chiudi",
+    "createFirst": "Crea la tua prima classe",
+    "pending": "Attendi",
+    "info": "Clicca sulla freccia o sul cestino, per aggiungere o rimuovere lo studente dalla classe",
+    "missingColor": "Seleziona un colore",
+    "missingAnimal": "Seleziona un animale",
+    "zeroAvailable": "Non hai ancora studenti iscritti o li hai già assegnati tutti a una classe",
+    "choseAnotherColor": "Errore: esiste già un badge di questo colore",
+    "generic": "Qualcosa è andato storto, riprova o contatta l'assistenza",
+    "colorSelect": "Scegli un colore",
+    "animalSelect": "Scegli un animale",
+    "classroomBadge": "Il badge di questa classe"
+  },
+  "studentManager": {
+    "summaries": "sommari",
+    "stats": "statistiche",
+    "enrolled": "classe",
+    "homework": "compiti",
+    "noClassroom": "Lo studente non è iscritto ad alcuna classe",
+    "noTexts": "Questo studente non ha ancora scritto nulla",
+    "noSelection": "Seleziona uno studente"
   }
 }

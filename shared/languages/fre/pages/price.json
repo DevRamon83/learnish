@@ -1,4 +1,6 @@
 {
+  "students": "élèves",
+  "teachers": "enseignants",
   "plans": ["plans", "FREE", "BASIC", "PRO"],
   "ads": ["ads", 3, 1, 0],
   "modules": ["modules", 1, 2, 3],

@@ -62,5 +62,12 @@
   "invalidLessonLevel": "Nivel de la lección ausente",
   "malformedAnswer": "La respuesta correcta que has introducido non es válida",
   "questionTooShort": "El texto de un ejercicio debe contener al menos tres palabras",
-  "invalidLastChar": "El último carácter debe ser una letra (no incluyas puntos o comas al final)"
+  "invalidLastChar": "El último carácter debe ser una letra (no incluyas puntos o comas al final)",
+  "noFile": "Adjunta un archivo",
+  "tooBigPic": "El archivo debe tener un tamaño máximo de 2MB",
+  "choseAPic": "Selecciona una imagen",
+  "emailMissing": "Introduce un correo electrónico válido",
+  "missing@": "El correo electrónico introducido no tiene un formato válido",
+  "invalid": "El correo electrónico introducido no es válido;",
+  "sequence": "es posible que hayas introducido un punto dos veces"
 }
