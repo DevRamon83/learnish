@@ -1,7 +1,8 @@
 import createTokenConfigs from "../../helpers/token/createTokenConfigs.js";
 import setTokenAndCookie from "../../helpers/token/setTokenAndCookie.js";
 import handleErrorResponse from "../../helpers/handleErrorResponse.js";
-import { Student, userModel } from "../../models/user.js";
+import { userModel } from "../../models/user.js";
+import { studentsFinder } from "../../services/populateStudentsList.js";
 
 const check = async (req, res) => {
   try {
@@ -27,16 +28,24 @@ const check = async (req, res) => {
       studentsList: null,
     };
 
-    if (user.userType === "teacher") {
-      const students = await Student.find({ _id: { $in: user.students } })
-        .select("username _id profilePic -userType classroom")
-        .lean();
+    const isATeacher = user.userType === "teacher";
 
-      response.studentsList = students;
+    if (isATeacher) {
       response.classrooms = user.classrooms;
     } else {
       response.classroom = user.classroom;
     }
+
+    const teacher = isATeacher ? user : user.teacher;
+    const myClassroom = isATeacher ? null : user.classroom;
+    const studentsList = await studentsFinder(
+      response,
+      teacher,
+      myClassroom,
+      isATeacher,
+    );
+    if (studentsList.error)
+      return handleErrorResponse(res, req, "generic", 404, log);
 
     return res.status(200).json(response);
   } catch (err) {

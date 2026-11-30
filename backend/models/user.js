@@ -86,7 +86,7 @@ const Teacher = userModel.discriminator(
   "teacher",
   new Schema({
     taughtLang: { type: String, enum: ["us", "en"] },
-    students: [{ type: Schema.Types.ObjectId }],
+    students: [{ type: Schema.Types.ObjectId, ref: "student" }],
 
     // Structure: { [animalKey]: [colorValues, ...] }
     // Enums and keys constraints are validated via middleware.
