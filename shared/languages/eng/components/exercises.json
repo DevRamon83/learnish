@@ -17,5 +17,12 @@
   "correctAnswer": "Select the correct answer from the words",
   "submitExercise": "submit the exercise",
   "success": "Congratulations! Your exercise has been successfully uploaded.",
-  "close": "Close"
+  "close": "Close",
+  "grammar": "grammar",
+  "selectLevel": "Select your current level",
+  "finish": "You have finished the exercises",
+  "grammarExercise": "Grammar exercises",
+  "question": "Question",
+  "correctAnswers": "Correct answers",
+  "check": "Check"
 }

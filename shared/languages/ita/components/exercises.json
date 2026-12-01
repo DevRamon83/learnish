@@ -17,5 +17,12 @@
   "correctAnswer": "Seleziona tra le varie parole la risposta corretta",
   "submitExercise": "invia l'esercizio",
   "success": "Complimenti! il tuo esercizio è stato caricato con successo.",
-  "close": "Chiudi"
+  "close": "Chiudi",
+  "grammar": "grammatica",
+  "selectLevel": "Seleziona il tuo livello attuale",
+  "finish": "Hai terminato gli esercizi",
+  "grammarExercise": "Esercizi di grammatica",
+  "question": "Domanda",
+  "correctAnswers": "Risposte corrette",
+  "check": "Verifica"
 }

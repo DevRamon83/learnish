@@ -17,5 +17,12 @@
   "correctAnswer": "Sélectionnez la bonne réponse parmi les mots",
   "submitExercise": "envoyer l'exercice",
   "success": "Félicitations ! Votre exercice a été mis en ligne avec succès.",
-  "close": "Fermer"
+  "close": "Fermer",
+  "grammar": "grammaire",
+  "selectLevel": "Sélectionnez votre niveau actuel",
+  "finish": "Vous avez terminé les exercices",
+  "grammarExercise": "Exercices de grammaire",
+  "question": "Question",
+  "correctAnswers": "Bonnes réponses",
+  "check": "Vérifier"
 }
