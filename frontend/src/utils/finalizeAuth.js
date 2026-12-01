@@ -1,19 +1,19 @@
-const successHandler = (resp, data, setError) => {
+const successHandler = (res, data, setError) => {
   const { dispatch, navigate, setUser, setAuth } = data;
 
   setError(null);
-  dispatch(setUser(resp));
+  dispatch(setUser(res));
   dispatch(setAuth("authenticated"));
-  navigate(`/user/${resp.type}/${resp.id}`);
+  navigate(`/user/${res.type}/${res.id}`);
 };
 
-const finalizeAuth = (resp, data, setError) => {
+const finalizeAuth = (res, data, setError) => {
   const { strings } = data;
 
-  if (resp.error) {
-    setError(strings[resp.errorMessage]);
+  if (res?.error) {
+    setError(strings[res.errorMessage]);
   } else {
-    successHandler(resp, data, setError);
+    successHandler(res, data, setError);
   }
 };
 
