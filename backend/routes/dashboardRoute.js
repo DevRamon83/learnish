@@ -14,6 +14,8 @@ import studentData from "../controllers/dashboard/studentData.js";
 import createClassroom from "../controllers/dashboard/createClassroom.js";
 import validateClassroom from "../middlewares/dashboard/validateClassroom.js";
 import changeClassroom from "../controllers/dashboard/changeClassroom.js";
+import exerciseCheck from "../middlewares/dashboard/exerciseCheck.js";
+import exercises from "../controllers/dashboard/exercises.js";
 
 const dashboardRoute = express.Router();
 
@@ -47,5 +49,7 @@ dashboardRoute.post(
   validateExercise,
   newExercise,
 );
+
+dashboardRoute.get("/exercises", ...protectedRoutes, exerciseCheck, exercises);
 
 export default dashboardRoute;
