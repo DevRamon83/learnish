@@ -48,7 +48,7 @@ export default function LoginForm({ strings, lang }) {
 
     dispatch(setAuth("pending"));
 
-    const resp = await fetchLogin(data);
+    const res = await fetchLogin(data);
 
     const config = {
       dispatch,
@@ -58,7 +58,7 @@ export default function LoginForm({ strings, lang }) {
       strings: errorStrings,
     };
 
-    finalizeAuth(resp.response, config, setError);
+    finalizeAuth(res.response, config, setError);
   };
 
   const newPasswordHandler = () => {
