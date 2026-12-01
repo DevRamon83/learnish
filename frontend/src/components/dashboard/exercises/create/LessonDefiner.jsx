@@ -1,4 +1,5 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
+import { useLessonsMap } from "../../../../hooks/useLessonsMap";
 
 export default function LessonDefiner({
   lessons,
@@ -9,18 +10,7 @@ export default function LessonDefiner({
   const [level, setLevel] = useState(null);
   const [selectedKey, setSelectedKey] = useState(null);
   const lessonMap = lessons.strings;
-  const levels = [
-    ...new Set(Array.from(lessonMap.values()).flatMap((obj) => obj.level)),
-  ];
-
-  const levelsMap = useMemo(() => {
-    const map = { a1: {}, a2: {}, b1: {}, b2: {}, c1: {}, c2: {} };
-    for (const key of lessonMap.keys()) {
-      const obj = lessonMap.get(key);
-      map[obj.level][key] = { index: obj.index, title: obj.title };
-    }
-    return map;
-  }, [lessonMap]);
+  const { levels, levelsObj } = useLessonsMap(lessonMap);
 
   useEffect(() => {
     setExercise((prev) => ({
@@ -62,7 +52,7 @@ export default function LessonDefiner({
         ))}
       </div>
 
-      {level && levelsMap && (
+      {level && levelsObj && (
         <>
           <h2>{strings.defineLesson}</h2>
           <select
@@ -71,7 +61,7 @@ export default function LessonDefiner({
             defaultValue={""}
           >
             <option value="">{strings.labelSelect}</option>
-            {Object.keys(levelsMap[level]).map((key) => (
+            {Object.keys(levelsObj[level]).map((key) => (
               <option key={`lessonIndex_${key}`} value={key}>
                 {lessonMap.get(key).title}
               </option>
