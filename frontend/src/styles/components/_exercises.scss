@@ -6,6 +6,10 @@
   align-items: center;
   gap: 35px;
   padding: 45px;
+  flex-wrap: wrap;
+
+  @include breakpoints.medium {
+  }
 }
 
 .exercises__cardsContainer-hide {
@@ -14,9 +18,14 @@
 
 .exercises__levelContainer {
   display: flex;
-  justify-content: flex-start;
+  justify-content: center;
   align-items: center;
   gap: 25px;
+  margin: 40px 0;
+
+  @include breakpoints.medium {
+    justify-content: flex-start;
+  }
 }
 
 .exercise__levelBtn {
@@ -31,6 +40,7 @@
   font-weight: bold;
   text-transform: uppercase;
   cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
 }
 
 .exercise__levelBtn-active {
@@ -82,7 +92,7 @@
   width: 100%;
   height: 100%;
   margin: 60px 0 0 0;
-  padding: 50px 0px 50px 30px;
+  padding: 50px 0px 50px 0;
   position: fixed;
   bottom: 0;
   background-color: gainsboro;
@@ -93,8 +103,12 @@
     width: 93%;
     height: 100%;
     margin: 60px 0 0 120px;
-    padding: 50px 30px;
+    padding: 50px 0 50px 50px;
   }
+}
+
+.exercise__container h2 {
+  padding-left: 25px;
 }
 
 .exercise__LRCard {
@@ -357,6 +371,7 @@
   font-size: 25px;
   text-align: center;
   padding: 10px 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
 
   @include breakpoints.medium {
     width: 50%;
@@ -375,6 +390,7 @@
   text-align: center;
   color: #002147;
   margin: 50px 0 30px 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
 
   @include breakpoints.medium {
     border: 1px solid black;
@@ -390,7 +406,7 @@
   justify-content: center;
   align-items: center;
   width: fit-content;
-  gap: 10px 0;
+  gap: 10px;
 }
 
 .exercise__typeDefiner {
@@ -427,10 +443,12 @@ select[name="selectLesson"] {
   width: 90%;
   margin: 0 0 0 5%;
   display: block;
+  background-color: white;
 
   @include breakpoints.medium {
     width: unset;
     margin: 0 0 10px 2%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
   }
 }
 
@@ -460,6 +478,7 @@ select[name="selectLesson"] {
   cursor: pointer;
   background-color: gainsboro;
   font-size: 13px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
 
   @include breakpoints.medium {
     font-size: unset;
@@ -544,6 +563,25 @@ select[name="selectLesson"] {
   border-radius: 10px;
 }
 
+.exercise__startBtn {
+  width: fit-content;
+  padding: 0 25px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #002147;
+  color: white;
+  font-weight: bold;
+  border: 1px solid black;
+  border-radius: 10px;
+  margin: 35px;
+  text-transform: uppercase;
+  font-size: 1.4em;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+}
+
 .exercise__questionContainer img {
   display: unset;
   margin: 0 15px;
@@ -587,4 +625,184 @@ select[name="selectLesson"] {
   text-transform: uppercase;
   font-weight: bold;
   cursor: pointer;
+}
+
+.exercise__studentContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid black;
+  width: 100%;
+  padding: 50px 25px;
+  background-color: #002147;
+  color: white;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+
+  @include breakpoints.medium {
+    margin: 100px 0 0 100px;
+    width: 80%;
+    border-radius: 10px;
+  }
+}
+
+.exercise__lessonTitle {
+  display: none;
+
+  @include breakpoints.medium {
+    position: absolute;
+    right: 0;
+    border-top: 1px solid black;
+    border-left: 1px solid black;
+    border-radius: 5px 0 0 0;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 1.2em;
+    height: 50px;
+    background-color: crimson;
+    width: fit-content;
+    padding: 0 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+    bottom: 75px;
+  }
+}
+
+.exercise__question {
+  display: flex;
+  gap: 15px;
+  font-size: 1.5em;
+  font-weight: bold;
+  flex-wrap: wrap;
+
+  @include breakpoints.medium {
+    font-size: 2em;
+  }
+}
+
+.exercise__multipleAnswers {
+  display: flex;
+  gap: 25px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.exercise__answerBtn {
+  border: 1px solid black;
+  width: fit-content;
+  padding: 5px 10px;
+  background-color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+  color: #002147;
+  font-weight: bold;
+}
+
+.exercise__answerBtn-active {
+  @extend .exercise__answerBtn;
+  background-color: black;
+  color: white;
+  font-weight: bold;
+}
+
+.exercise__btnsContainer {
+  display: flex;
+  gap: 25px;
+  position: absolute;
+  bottom: 85px;
+  left: 0;
+  background-color: white;
+  border-top: 1px solid black;
+  height: 125px;
+  width: 100%;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 25px 0;
+
+  @include breakpoints.medium {
+    bottom: 0;
+    padding: unset;
+    height: 75px;
+  }
+}
+
+%btnsExercise {
+  background-color: #002147;
+  text-transform: uppercase;
+  font-weight: bold;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  border: 1px solid black;
+  border-radius: 5px;
+  height: 30px;
+  width: fit-content;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+}
+
+.exercise__btnsContainer button {
+  @extend %btnsExercise;
+  padding: 5px 10px;
+  color: white;
+}
+
+.exercise__counter {
+  @extend %btnsExercise;
+  cursor: unset;
+}
+
+.exercise__counterLabel {
+  @extend %btnsExercise;
+  color: white;
+  border-right: 1px solid black;
+  height: 100%;
+  padding: 0 10px;
+  cursor: unset;
+}
+
+.exercise__counterValue {
+  @extend %btnsExercise;
+  background-color: white;
+  border-radius: unset;
+  color: red;
+  padding: 0 10px;
+  border-right: 0;
+  cursor: unset;
+}
+
+.exercise__correctAnswer {
+  @extend .exercise__answerBtn;
+  background-color: lime !important;
+  color: black !important;
+}
+
+.exercise__input {
+  background-color: aliceblue;
+  outline: none;
+  font-weight: bold;
+  font-size: 0.5em;
+}
+
+.exercise__inputCorrect {
+  @extend .exercise__input;
+  background-color: chartreuse;
+}
+
+.exercise__inputWrong {
+  @extend .exercise__input;
+  background-color: red;
+}
+
+.exercise__btnsContainer h4 {
+  color: #002147;
+  text-transform: uppercase;
+  font-size: 1.5em;
+  text-decoration: underline;
 }

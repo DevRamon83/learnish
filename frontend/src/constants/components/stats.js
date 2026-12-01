@@ -10,6 +10,7 @@ export const classes = {
   labels: "chart__labels",
   statsContainer: "stats__container",
   stackedBarBase: "chart__stackedBar-",
+  noStats: "stats__noStats",
 };
 
 export const ids = {
