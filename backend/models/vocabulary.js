@@ -53,6 +53,7 @@ const vocabularySchema = new Schema(
 vocabularySchema.index({ level: 1, type: 1 });
 vocabularySchema.index({ createdAt: -1 });
 vocabularySchema.index({ flashcard: -1, level: 1, type: 1 });
+vocabularySchema.index({ word: 1 });
 
 const vocabularyModel = mongoose.model("Vocabulary", vocabularySchema);
 
