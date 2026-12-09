@@ -26,6 +26,7 @@ export const API_URLS = {
     newClassroom: "/newClassroom",
     changeClassroom: "/changeClassroom",
     exercises: "/exercises",
+    words: "/words",
   },
   messages: {
     base: "/messages",
