@@ -16,6 +16,7 @@ import validateClassroom from "../middlewares/dashboard/validateClassroom.js";
 import changeClassroom from "../controllers/dashboard/changeClassroom.js";
 import exerciseCheck from "../middlewares/dashboard/exerciseCheck.js";
 import exercises from "../controllers/dashboard/exercises.js";
+import { dictionary } from "../controllers/dashboard/dictionary.js";
 
 const dashboardRoute = express.Router();
 
@@ -51,5 +52,6 @@ dashboardRoute.post(
 );
 
 dashboardRoute.get("/exercises", ...protectedRoutes, exerciseCheck, exercises);
+dashboardRoute.get("/words", ...protectedRoutes, dictionary);
 
 export default dashboardRoute;
