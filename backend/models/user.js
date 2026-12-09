@@ -51,7 +51,7 @@ const Student = userModel.discriminator(
   "student",
   new Schema({
     shareErrors: { type: Boolean, required: true, default: true },
-    targetLang: { type: String, enum: ["us", "en"] },
+    targetLang: { type: String, enum: ["us", "en"], default: "us" },
     teacher: {
       id: { type: Schema.Types.ObjectId },
       username: { type: String },
@@ -85,7 +85,7 @@ const productSchema = new Schema(
 const Teacher = userModel.discriminator(
   "teacher",
   new Schema({
-    taughtLang: { type: String, enum: ["us", "en"] },
+    taughtLang: { type: String, enum: ["us", "en"], default: "us" },
     students: [{ type: Schema.Types.ObjectId, ref: "student" }],
 
     // Structure: { [animalKey]: [colorValues, ...] }

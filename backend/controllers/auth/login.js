@@ -26,6 +26,9 @@ const login = async (req, res) => {
     user.isRevoked = false;
     await user.save();
 
+    const isATeacher = user.userType === "teacher";
+    const userLang = isATeacher ? user.taughtLang : user.targetLang;
+
     const configData = {
       username: user.username,
       id: user._id,
@@ -35,6 +38,7 @@ const login = async (req, res) => {
       teacherData: user.teacher ?? null,
       unreadMessages: user.unreadMessages,
       studentsList: null,
+      targetLang: userLang ?? "us",
     };
 
     const { accessConfig, refreshConfig } = createTokenConfigs(configData);
@@ -42,8 +46,6 @@ const login = async (req, res) => {
     await setTokenAndCookie(res, accessConfig);
 
     await setTokenAndCookie(res, refreshConfig);
-
-    const isATeacher = user.userType === "teacher";
 
     if (isATeacher) {
       configData.classrooms = user.classrooms;

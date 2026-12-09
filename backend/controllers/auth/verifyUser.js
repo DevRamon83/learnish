@@ -31,11 +31,15 @@ const verifyUser = async (req, res) => {
     user.confirmationToken = undefined;
     await user.save();
 
+    const isATeacher = user.userType === "teacher";
+    const userLang = isATeacher ? user.taughtLang : user.targetLang;
+
     const configData = {
       username: user.username,
       id: user._id,
       plan: user.plan,
       type: user.userType,
+      targetLang: userLang ?? "us",
     };
     const { accessConfig, refreshConfig } = createTokenConfigs(configData);
 
@@ -48,6 +52,7 @@ const verifyUser = async (req, res) => {
       username: user.username,
       id: user._id,
       type: user.userType,
+      targetLang: user.targetLang ?? "us",
     };
 
     res.status(200).json(response);

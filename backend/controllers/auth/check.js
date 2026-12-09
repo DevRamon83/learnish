@@ -16,6 +16,9 @@ const check = async (req, res) => {
 
     const user = await userModel.findById(payload.id).lean();
 
+    const isATeacher = user.userType === "teacher";
+    const userLang = isATeacher ? user.taughtLang : user.targetLang;
+
     const response = {
       error: false,
       username: payload.username,
@@ -26,9 +29,8 @@ const check = async (req, res) => {
       teacherData: user.teacher ?? null,
       unreadMessages: user.unreadMessages,
       studentsList: null,
+      targetLang: userLang ?? "us",
     };
-
-    const isATeacher = user.userType === "teacher";
 
     if (isATeacher) {
       response.classrooms = user.classrooms;
