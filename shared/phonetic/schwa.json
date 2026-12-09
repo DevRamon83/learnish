@@ -1,0 +1,72 @@
+{
+  "sound": "/ə/",
+  "type": "vowel",
+  "title": {
+    "italian": "Vocale centrale media",
+    "english": "Mid central vowel",
+    "spanish": "Vocal central media",
+    "french": "Voyelle moyenne centrale"
+  },
+  "howLabel": {
+    "italian": "Come produrlo",
+    "english": "How to produce it",
+    "spanish": "Comment le produire",
+    "french": "Cómo producirlo"
+  },
+  "explain": {
+    "italian": "È il suono più comune dell'inglese americano; lo Schwa è una vocale debole, brevissima e completamente rilassata. Compare quasi sempre nelle sillabe non accentate, indipendentemente dalla vocale scritta (a, e, i, o, u).",
+    "english": "It is the most common sound in American English; the schwa is a weak, very short, and completely relaxed vowel. It almost always appears in unstressed syllables, regardless of the written vowel (a, e, i, o, u).",
+    "spanish": "Es el sonido más común del inglés estadounidense; la schwa es una vocal débil, brevísimay completamente relajada. Aparece casi siempre en las sílabas átonas, independientemente de la vocal escrita (a, e, i, o, u).",
+    "french": "C'est le son le plus courant de l'anglais américain ; le schwa est une voyelle faible, très brève et complètement relâchée. Il apparaît presque toujours dans les syllabes non accentuées, quelle que soit la voyelle écrite (a, e, i, o, u)."
+  },
+  "howList": {
+    "italian": ["Mandibola e labbra", "Lingua", "Suono"],
+    "english": ["Jaw and lips", "Tongue", "Sound"],
+    "spanish": ["Mandíbula y labios", "Lengua", "Sonido"],
+    "french": ["Mâchoire et lèvres", "Langue", "Son"]
+  },
+  "howTexts": {
+    "italian": [
+      "Lascia la bocca socchiusa e le labbra neutre, senza arrotondarle né tirarle.",
+      "Tienila completamente piatta e morbida al centro della bocca, senza farle toccare né i denti né il palato.",
+      "Emetti un breve suono neutro e rilassato, simile a un leggero sospiro o al suono che fai quando esiti dicendo \"uh...\"."
+    ],
+    "english": [
+      "Leave your mouth slightly open and your lips neutral, without rounding or pulling them.",
+      "Keep it completely flat and soft in the center of your mouth, without letting it touch your teeth or the roof of your mouth.",
+      "Make a short, neutral, and relaxed sound, similar to a light sigh or the sound you make when hesitating by saying \"uh...\"."
+    ],
+    "spanish": [
+      "Deja la boca entreabierta y los labios neutros, sin redondearlos ni estirarlos.",
+      "Mantenla completamente plana y suave en el centro de la boca, sin que toque los dientes ni el paladar.",
+      "Emite un sonido breve, neutro y relajado, parecido a un ligero suspiro o al sonido que haces cuando dudas diciendo \"uh...\"."
+    ],
+    "french": [
+      "Laisse la bouche entrouverte et les lèvres neutres, sans les arrondir ni les étirer.",
+      "Garde-la complètement plate et souple au centre de la bouche, sans qu'elle touche les dents ni le palais.",
+      "Émets un son bref, neutre et détendu, semblable à un léger soupir ou au son que tu fais quand tu hésites en disant « uh... »."
+    ]
+  },
+  "name": "schwa",
+  "words": [
+    "about",
+    "again",
+    "ago",
+    "agree",
+    "alone",
+    "away",
+    "animal",
+    "camera",
+    "family",
+    "holiday",
+    "memory",
+    "president",
+    "banana",
+    "problem",
+    "student",
+    "open",
+    "common",
+    "salad",
+    "bottom"
+  ]
+}

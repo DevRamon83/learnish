@@ -11,6 +11,7 @@ import {
 } from "ramon-vanilla";
 import validators from "./validators/index.js";
 import helpers from "./helpers/index.js";
+import phonetic from "./phonetic/index.js";
 
 const bundle = {
   langs,
@@ -24,6 +25,7 @@ const bundle = {
   emailValidator,
   helpers,
   dialogues,
+  phonetic,
 };
 
 export default bundle;
