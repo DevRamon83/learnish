@@ -8,6 +8,7 @@ const initialState = {
     id: null,
     plan: null,
     type: null,
+    targetLang: null,
     pic: { bucketImg: null, fileName: null, storage: null },
     teacherData: { id: null, username: null },
     studentsList: [],
