@@ -55,10 +55,10 @@ export default function LoginForm({ strings, lang }) {
       navigate,
       setAuth,
       setUser,
-      strings: errorStrings,
+      strings: errorStrings.strings,
     };
 
-    finalizeAuth(res.response, config, setError);
+    finalizeAuth(res.response ?? res, config, setError);
   };
 
   const newPasswordHandler = () => {

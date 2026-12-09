@@ -10,7 +10,7 @@ const successHandler = (res, data, setError) => {
 const finalizeAuth = (res, data, setError) => {
   const { strings } = data;
 
-  if (res?.error) {
+  if (!res || res?.error) {
     setError(strings[res.errorMessage]);
   } else {
     successHandler(res, data, setError);
