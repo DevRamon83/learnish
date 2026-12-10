@@ -11,6 +11,7 @@ export const useChatInitialization = (user) => {
     if (user.type === "teacher") {
       setChatList(user.studentsList);
     } else {
+      const classmates = user.studentsList ? [...user.studentsList] : [];
       setChatList([
         {
           _id: user.teacherData.id,
@@ -21,7 +22,7 @@ export const useChatInitialization = (user) => {
             storage: "supabase",
           },
         },
-        ...user.studentsList,
+        ...classmates,
       ]);
     }
   }, [user]);
