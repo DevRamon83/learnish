@@ -4,12 +4,14 @@ import { useLang } from "../../../hooks/useLang";
 import { i18nAddresses } from "../../../constants/i18nAddresses";
 import { classes } from "../../../constants/components/exercises";
 import ExerciseCards from "../../../ui/exercises/ExerciseCards";
+import Grammar from "./Grammar";
+import Phonetic from "./Phonetic";
 
 export default function Exercises() {
   const [currentExercise, setCurrentExercise] = useState(null);
   const [cardsClass, setCardsClass] = useState("exercises__cardsContainer");
   const [panel, setPanel] = useState("");
-  const exercises = ["lar"];
+  const exercises = ["lar", "grammar", "phonetic"];
   const { strings } = useLang(i18nAddresses.exercises);
   // A unique timestamp is used as a key to force React to completely unmount and destroy
   // the component tree when switching panels. This safely flushes out all internal states
@@ -51,6 +53,12 @@ export default function Exercises() {
             strings={strings}
             setPanel={setPanel}
           />
+        )}
+        {currentExercise === "grammar" && (
+          <Grammar setPanel={setPanel} strings={strings} />
+        )}
+        {currentExercise === "phonetic" && (
+          <Phonetic setPanel={setPanel} strings={strings} />
         )}
       </div>
     </div>
