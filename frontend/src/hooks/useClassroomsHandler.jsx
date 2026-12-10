@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 
 const useClassroomsHandler = (currentClassroom, students) => {
   const available = students
-    .filter((student) => student.classroom.length === 0)
+    .filter((student) => !student.classroom)
     .map((student) => student.username);
 
   const [free, setFree] = useState([]);
