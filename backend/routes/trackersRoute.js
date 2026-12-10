@@ -6,12 +6,7 @@ import trackerValidation from "../middlewares/trackerValidation.js";
 
 const trackersRoute = express.Router();
 
-trackersRoute.post(
-  "/unlockLesson",
-  ...protectedRoutes,
-  trackerValidation,
-  unlock,
-);
-trackersRoute.get("/unlockedLessons", ...protectedRoutes, unlocked);
+trackersRoute.post("/unlock", ...protectedRoutes, trackerValidation, unlock);
+trackersRoute.get("/unlocked", ...protectedRoutes, unlocked);
 
 export default trackersRoute;

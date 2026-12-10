@@ -15,7 +15,7 @@ import teacherActionValidator from "../middlewares/update/teacherActionValidator
 const updateRoute = express.Router();
 
 updateRoute.post(
-  "/profilePic",
+  "/avatar",
   ...protectedRoutes,
   parseProfilePic,
   prepareProfilePic,
@@ -30,14 +30,14 @@ updateRoute.post(
 );
 
 updateRoute.post(
-  "/newPassword",
+  "/password",
   ...protectedRoutes,
   settingsValidator,
   saveNewPassword,
 );
 
 updateRoute.post(
-  "/dataContract",
+  "/contract",
   ...protectedRoutes,
   settingsValidator,
   saveDataContract,
@@ -51,7 +51,7 @@ updateRoute.post(
 );
 
 updateRoute.post(
-  "/teacherAction",
+  "/teacher",
   ...protectedRoutes,
   teacherActionValidator,
   teacherAction,

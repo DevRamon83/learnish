@@ -21,31 +21,26 @@ import { dictionary } from "../controllers/dashboard/dictionary.js";
 const dashboardRoute = express.Router();
 
 // need specific validation middleware
-dashboardRoute.post(
-  "/newSummary",
-  ...protectedRoutes,
-  validateSummary,
-  newSummary,
-);
+dashboardRoute.post("/summary", validateSummary, newSummary);
 
-dashboardRoute.post("/aiCorrection", ...protectedRoutes, aiCorrection);
-dashboardRoute.post("/newStat", ...protectedRoutes, newStats);
-dashboardRoute.get("/getStats", ...protectedRoutes, getStats);
+dashboardRoute.post("/correction", ...protectedRoutes, aiCorrection);
+dashboardRoute.post("/stats", ...protectedRoutes, newStats);
+dashboardRoute.get("/stats", ...protectedRoutes, getStats);
 dashboardRoute.get("/flashcards", ...protectedRoutes, flashcards);
-dashboardRoute.get("/summariesList", ...protectedRoutes, summariesList);
+dashboardRoute.get("/summaries", ...protectedRoutes, summariesList);
 dashboardRoute.get("/teachers", ...protectedRoutes, teachersList);
-dashboardRoute.get("/studentData", ...protectedRoutes, studentData);
+dashboardRoute.get("/student_data", ...protectedRoutes, studentData);
 dashboardRoute.post(
-  "/newClassroom",
+  "/classroom",
   ...protectedRoutes,
   validateClassroom,
   createClassroom,
 );
 
-dashboardRoute.post("/changeClassroom", ...protectedRoutes, changeClassroom);
+dashboardRoute.patch("/classroom", ...protectedRoutes, changeClassroom);
 
 dashboardRoute.post(
-  "/newExercise",
+  "/exercise",
   ...protectedRoutes,
   validateExercise,
   newExercise,

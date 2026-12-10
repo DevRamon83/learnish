@@ -8,14 +8,14 @@ import validateRetrieveMessages from "../middlewares/dashboard/validateRetrieveM
 
 const messagesRoute = express.Router();
 
-messagesRoute.post("/newContact", validateNewContact, newContactRequest);
+messagesRoute.post("/contact", validateNewContact, newContactRequest);
 
 messagesRoute.get(
-  "/retrieveMessages",
+  "/retrieve",
   ...protectedRoutes,
   validateRetrieveMessages,
   retrieveMessages,
 );
-messagesRoute.post("/updateMessages", ...protectedRoutes, updateMessages);
+messagesRoute.post("/update_unread", ...protectedRoutes, updateMessages);
 
 export default messagesRoute;
