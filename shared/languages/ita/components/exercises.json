@@ -24,5 +24,9 @@
   "grammarExercise": "Esercizi di grammatica",
   "question": "Domanda",
   "correctAnswers": "Risposte corrette",
-  "check": "Verifica"
+  "check": "Verifica",
+  "phoneticExercise": "Esercizi di fonetica",
+  "vowels": "vocali",
+  "consonants": "consonanti",
+  "phonetic": "fonetica"
 }
