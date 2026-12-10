@@ -26,7 +26,7 @@ const validationSwitch = (req, tracker) => {
   const { lessonIndex, level } = req.body;
 
   switch (tracker) {
-    case "unlockLesson":
+    case "unlock":
       return unlockValidation(lessonIndex, level);
 
     default:
@@ -37,6 +37,7 @@ const validationSwitch = (req, tracker) => {
 const trackerValidation = async (req, res, next) => {
   const tracker = req.path.replace("/", "");
   const isValid = validationSwitch(req, tracker);
+
   const log = true;
   if (isValid.invalid) {
     return handleErrorResponse(res, req, `error in ${tracker}`, 400, log);
