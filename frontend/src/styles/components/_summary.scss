@@ -218,6 +218,7 @@
   flex-basis: 90%;
   height: fit-content;
   margin-bottom: 6vh;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
 
   @include breakpoints.medium {
     flex-basis: 25%;
