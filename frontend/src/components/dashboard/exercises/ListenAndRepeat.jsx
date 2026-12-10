@@ -41,7 +41,12 @@ export default function ListenAndRepeat({ setPanel, strings }) {
           />
           {dialogueKeys.map((key) => (
             <div className={classes.larCard} key={key}>
-              <img src={`/lar/${key}.jpg`} alt={key} title={key} />
+              <img
+                className={classes.larImg}
+                src={`/lar/${key}.jpg`}
+                alt={key}
+                title={key}
+              />
               <>
                 {levels.map((level) => (
                   <Level
