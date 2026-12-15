@@ -38,7 +38,6 @@ const newPswConfigBuilder = (strings, process) => {
   return {
     configArray: [...pswArray],
     isAsync: false,
-    i18n: true,
   };
 };
 

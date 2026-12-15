@@ -32,7 +32,6 @@ const contactConfigBuilder = (strings) => {
   return {
     configArray: dataMsg,
     isAsync: false,
-    i18n: true,
   };
 };
 

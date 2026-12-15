@@ -29,7 +29,6 @@ const contractConfigBuilder = (strings, array) => {
   return {
     configArray: basicArray,
     isAsync: false,
-    i18n: true,
   };
 };
 

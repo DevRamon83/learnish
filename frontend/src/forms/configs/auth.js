@@ -121,7 +121,6 @@ const authConfigBuilder = (strings, process) => {
   return {
     configArray: array,
     isAsync: false,
-    i18n: true,
   };
 };
 

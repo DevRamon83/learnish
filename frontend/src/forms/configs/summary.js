@@ -38,7 +38,6 @@ const summaryConfigBuilder = (strings) => {
   return {
     configArray: array,
     isAsync: false,
-    i18n: true,
   };
 };
 
