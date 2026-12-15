@@ -24,11 +24,10 @@ export default function Phonetic({ setPanel, strings }) {
   }
 
   const lessons = phonetic[targetLang];
-
-  const lessonKeys = Object.keys(lessons);
+  const currentLesson = lessons[lesson];
 
   const { words, error, currentWord, nextWord, yourWord, wordList } =
-    usePhonetic(targetLang, setLesson, lessonKeys, lessons);
+    usePhonetic(targetLang, setLesson, currentLesson);
 
   const wordObject = words?.filter((w) => {
     return w.word === yourWord;
@@ -42,7 +41,6 @@ export default function Phonetic({ setPanel, strings }) {
   );
 
   const soundsList = sounds === strings.vowels ? vowels : consonants;
-  const currentLesson = lessons[lesson];
 
   return (
     <>
@@ -64,7 +62,7 @@ export default function Phonetic({ setPanel, strings }) {
             classes={classes}
           />
         )}
-        {currentLesson && (
+        {currentLesson && wordObject.length !== 0 && (
           <>
             <PhoneticExplain
               currentLesson={currentLesson}

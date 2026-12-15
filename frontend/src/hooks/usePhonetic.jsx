@@ -3,23 +3,29 @@ import fetchWords from "../api/handlers/fetchWords";
 import { useLang } from "./useLang";
 import { i18nAddresses } from "../constants/i18nAddresses";
 
-const usePhonetic = (targetLang, setLesson, lessonKeys, lessons) => {
+const usePhonetic = (targetLang, setLesson, currentLesson) => {
   const [words, setWords] = useState(null);
   const [error, setError] = useState("");
+  const [wordList, setWordList] = useState([]);
   const [currentWord, setCurrentWord] = useState(0);
   const errorStrings = useLang(i18nAddresses.errors);
 
-  const wordList = lessonKeys.flatMap((key) => lessons[key].words);
   const yourWord = wordList[currentWord];
 
   const nextWord = (close) => {
-    if (currentWord < wordList.length - 1 && !close) {
+    const index = currentWord + 1;
+    if (index < wordList.length && !close) {
       setCurrentWord((prev) => prev + 1);
     } else {
       setCurrentWord(0);
       setLesson(null);
     }
   };
+
+  useEffect(() => {
+    if (!currentLesson) return;
+    setWordList(currentLesson.words);
+  }, [currentLesson]);
 
   useEffect(() => {
     if (!targetLang || words) return;
