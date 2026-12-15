@@ -1,0 +1,71 @@
+{
+  "sound": "/θ/",
+  "type": "consonant",
+  "title": {
+    "italian": "Fricativa dentale sorda",
+    "english": "Voiceless dental fricative",
+    "spanish": "Fricativa dental sorda",
+    "french": "Fricative dentale sourde"
+  },
+  "howLabel": {
+    "italian": "Come produrlo",
+    "english": "How to produce it",
+    "spanish": "Comment le produire",
+    "french": "Cómo producirlo"
+  },
+  "explain": {
+    "italian": "Il suono di parole come think, three e bath; si tratta di un suono morbido e continuo, prodotto facendo scorrere l'aria tra la lingua e i denti.",
+    "english": "The sound in words like think, three, and bath; it is a soft, continuous sound produced by letting air flow between the tongue and the teeth.",
+    "spanish": "El sonido de palabras como think, three y bath; se trata de un sonido suave y continuo, producido al hacer pasar el aire entre la lengua y los dientes.",
+    "french": "Le son de mots comme think, three et bath ; il s'agit d'un son doux et continu, produit en faisant passer l'air entre la langue et les dents."
+  },
+  "howList": {
+    "italian": ["Lingua", "Flusso d'aria", "Corde vocali"],
+    "english": ["Tongue", "Airflow", "Vocal cords"],
+    "spanish": ["Lengua", "Flujo de aire", "Cuerdas vocales"],
+    "french": ["Langue", "Flux d'air", "Cordes vocales"]
+  },
+  "howTexts": {
+    "italian": [
+      "Porta la punta della lingua in avanti e appoggiala leggermente tra gli incisivi superiori e inferiori (sporgere appena di un millimetro).",
+      "Soffia delicatamente lasciando che l'aria passi nella fessura tra la lingua e i denti superiori, creando un leggero fruscio.",
+      "Non far vibrare la gola (è un suono sordo, come una S o una F)."
+    ],
+    "english": [
+      "Bring the tip of your tongue forward and place it lightly between your upper and lower front teeth (protruding by just a millimeter).",
+      "Blow gently, letting the air pass through the gap between your tongue and your upper teeth, creating a soft hissing sound.",
+      "Do not vibrate your throat (it is a voiceless sound, like an S or an F)."
+    ],
+    "spanish": [
+      "Lleva la punta de la lengua hacia adelante y apóyala ligeramente entre los incisivos superiores e inferiores (sobresaliendo apenas un milímetro).",
+      "Sopla suavemente dejando que el aire pase por la rendija entre la lengua y los dientes superiores, creando un ligero silbido.",
+      "No hagas vibrar la garganta (es un sonido sordo, como una S o una F)."
+    ],
+    "french": [
+      "Avance le bout de la langue et pose-le légèrement entre les incisives supérieures et inférieures (en la faisant dépasser d'à peine un millimètre).",
+      "Souffle doucement en laissant l'air passer dans l'espace entre la langue et les dents supérieures, créant un léger chuintement.",
+      "Ne fais pas vibrer la gorge (c'est un son sourd, comme un S ou un F)."
+    ]
+  },
+  "name": "theta",
+  "words": [
+    "think",
+    "three",
+    "bath",
+    "thank",
+    "thing",
+    "thought",
+    "thousand",
+    "throw",
+    "healthy",
+    "nothing",
+    "something",
+    "birthday",
+    "author",
+    "both",
+    "earth",
+    "month",
+    "mouth",
+    "north"
+  ]
+}
