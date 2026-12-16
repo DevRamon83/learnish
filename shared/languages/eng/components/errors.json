@@ -69,5 +69,6 @@
   "emailMissing": "Enter a valid email",
   "missing@": "The entered email does not have a valid format",
   "invalid": "The entered email is not valid;",
-  "sequence": "you may have entered a dot twice"
+  "sequence": "you may have entered a dot twice",
+  "ping": "This site is hosted on free hosting; the server will take 30 to 50 seconds to wake up and respond."
 }

@@ -69,5 +69,6 @@
   "emailMissing": "Inserisci una mail valida",
   "missing@": "La mail inserita non ha un formato valido",
   "invalid": "La mail inserita non è valida;",
-  "sequence": "potresti aver inserito due volte un punto"
+  "sequence": "potresti aver inserito due volte un punto",
+  "ping": "Questo sito è ospitato su un hosting gratuito, il server impiegherà dai 30 ai 50 secondi per attivarsi e rispondere."
 }

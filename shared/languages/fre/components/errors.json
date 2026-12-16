@@ -69,5 +69,6 @@
   "emailMissing": "Saisissez une adresse e-mail valide",
   "missing@": "L'adresse e-mail saisie n'a pas un format valide",
   "invalid": "L'adresse e-mail saisie n'est pas valide ;",
-  "sequence": "vous avez peut-être saisi un point deux fois"
+  "sequence": "vous avez peut-être saisi un point deux fois",
+  "ping": "Ce site est hébergé sur un serveur gratuit, il faudra entre 30 et 50 secondes pour qu'il s'active et réponde."
 }

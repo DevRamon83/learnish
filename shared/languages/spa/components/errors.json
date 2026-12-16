@@ -69,5 +69,6 @@
   "emailMissing": "Introduce un correo electrónico válido",
   "missing@": "El correo electrónico introducido no tiene un formato válido",
   "invalid": "El correo electrónico introducido no es válido;",
-  "sequence": "es posible que hayas introducido un punto dos veces"
+  "sequence": "es posible que hayas introducido un punto dos veces",
+  "ping": "Este sitio está alojado en un servidor gratuito; el servidor tardará entre 30 y 50 segundos en activarse y responder."
 }
