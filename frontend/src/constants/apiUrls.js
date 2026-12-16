@@ -1,5 +1,6 @@
 export const API_URLS = {
   base: "http://localhost:4000/api",
+  ping: "/ping",
   auth: {
     base: "/auth",
     login: "/login",
