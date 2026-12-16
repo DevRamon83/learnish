@@ -70,3 +70,70 @@ button {
   font-family: "Roboto", sans-serif;
   font-size: 16px;
 }
+
+.auth__alert {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  flex-direction: column;
+}
+
+.auth__loginAlertContent {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: white;
+  border: 1px solid black;
+  padding: 25px 50px;
+  border-radius: 15px;
+  line-height: 1.9em;
+  font-size: 1.4em;
+
+  @include breakpoints.medium {
+    width: 90%;
+    height: 50%;
+  }
+}
+
+.auth__alert p {
+  @extend .auth__loginAlertContent;
+  width: 90%;
+}
+
+.auth__alertBtn {
+  padding: 5px 15px;
+  border-radius: 5px;
+  background-color: #002147;
+  color: white;
+  margin: 10px;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 12px;
+  cursor: pointer;
+
+  @include breakpoints.medium {
+    margin: 25px;
+  }
+}
+
+.auth__loginText {
+  color: crimson;
+  text-decoration: underline;
+}
+
+.auth__btnContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
