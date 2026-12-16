@@ -3,7 +3,7 @@ import TeachersProfile from "../../../ui/teachers/TeachersProfile";
 import fetchYourTeacher from "../../../api/handlers/fetchYourTeacher";
 import { useLang } from "../../../hooks/useLang";
 import { i18nAddresses } from "../../../constants/i18nAddresses";
-import useTeacherNav from "../../../hooks/UseTeacherNav";
+import useTeacherNav from "../../../hooks/useTeacherNav";
 import useRetriveTeachersList from "../../../hooks/useRetriveTeachersList";
 import { useState } from "react";
 import TeacherDeactivateAlert from "../../../ui/settings/TeacherDeactivateAlert";
