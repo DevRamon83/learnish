@@ -50,6 +50,9 @@ app.use(express.json({ limit: "10kb" }));
 app.use(cookieParser());
 app.set("securityCache", securityCache);
 
+app.get("/api/ping", (req, res) => {
+  res.status(200).json({ error: false, message: "ok" });
+});
 app.use("/api/auth", authRoute);
 app.use("/api/dashboard", dashboardRoute);
 app.use("/api/messages", messagesRoute);
