@@ -8,9 +8,12 @@ import { useState } from "react";
 import ScrollReveal from "../components/ScrollReveal";
 import { classes } from "../constants/pages/home";
 import { i18nAddresses } from "../constants/i18nAddresses";
+import { usePing } from "../hooks/usePing";
 
 export default function Home() {
   const { strings } = useLang(i18nAddresses.home);
+  usePing();
+
   const [showSignup, setShowSignup] = useState(true);
   const signupHandler = (action) => {
     if (action === "show") {
