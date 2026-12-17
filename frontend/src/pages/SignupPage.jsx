@@ -16,7 +16,7 @@ export default function SignupPage() {
     <main className={classes.mainSignup}>
       {!close && isAwake && <SignupAlert setClose={setClose} />}
       {isAwake && <SignupForm key={lang} strings={strings} lang={lang} />}
-      {isAwake === false && <WaitingForWakeUp />}
+      {!isAwake && <WaitingForWakeUp />}
     </main>
   );
 }

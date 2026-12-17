@@ -18,7 +18,7 @@ export default function Login() {
       {!close && isAwake && <LoginAlert setClose={setClose} />}
 
       {isAwake && <LoginForm strings={strings} key={lang} lang={lang} />}
-      {isAwake === false && <WaitingForWakeUp />}
+      {!isAwake && <WaitingForWakeUp />}
     </main>
   );
 }
