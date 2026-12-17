@@ -6,7 +6,7 @@ const createTokenConfigs = (configData) => {
     type,
     plan,
     expiresIn: "5m",
-    maxAge: null,
+    maxAge: 255 * 60 * 1000,
     tokenName: process.env.ACCESS_TOKEN,
   };
 
@@ -16,7 +16,7 @@ const createTokenConfigs = (configData) => {
     type,
     plan,
     expiresIn: "255m",
-    maxAge: null,
+    maxAge: 255 * 60 * 1000,
     tokenName: process.env.REFRESH_TOKEN,
   };
 
