@@ -21,8 +21,7 @@ export const getSocket = () => {
 };
 
 export const socketConnection = () => {
-  const backendOrigin = API_URLS.base.replace("/api", "");
-  const socketState = initializeSocket(backendOrigin);
+  const socketState = initializeSocket(API_URLS.socket);
 
   if (socketState.newActivation) {
     socketActions("register_user");

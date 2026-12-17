@@ -1,5 +1,11 @@
+const API_BASE = import.meta.env.PROD ? "/api" : "http://localhost:3000/api";
+const SOCKET_BASE = import.meta.env.PROD
+  ? "https://learnish-4nc6.onrender.com"
+  : "http://localhost:3000";
+
 export const API_URLS = {
-  base: "http://localhost:4000/api",
+  base: API_BASE,
+  socket: SOCKET_BASE,
   ping: "/ping",
   auth: {
     base: "/auth",
